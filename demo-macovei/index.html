@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tâmplăria Macovei — Machetă site</title>
+<meta name="theme-color" content="#3b2416">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tâmplăria Macovei – Mobilier din lemn masiv la comandă">
+<meta property="og:description" content="Varianta completă: galerie de lucrări cu detalii și prețuri. Machetă de site realizată de Andrei.">
+<meta property="og:url" content="https://falkyy.github.io/demo-macovei/">
+<meta property="og:image" content="https://falkyy.github.io/demo-macovei/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16100b);--ink:light-dark(#22170f,#f3ebe2);--soft:light-dark(#6b5a4c,#c9b9aa);--card:light-dark(#f6f1ec,#221911);--nuc:#3b2416;--miere:#e0a43a;--line:light-dark(#e6ddd3,#3a2c20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:72px}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+.demo{background:var(--miere);color:#2a1a0e;font-size:13px;text-align:center;padding:6px 12px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+nav{background:var(--nuc);color:#f3ebe2}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font-family:Archivo;font-weight:800;font-size:20px;text-decoration:none}
+.logo span{color:var(--miere)}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{text-decoration:none;opacity:.85}nav ul a:hover{opacity:1;color:var(--miere)}
+.hero{background:var(--nuc);color:#f3ebe2;padding:32px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px)}
+.hero p{color:#d9c8b6;max-width:46ch;font-size:17px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px;transition:transform .15s ease-out,filter .15s ease-out}
+.btn:hover{filter:brightness(1.08)}.btn:active{transform:scale(.97)}
+.btn:focus-visible,button:focus-visible{outline:2px solid var(--miere);outline-offset:3px}
+.b1{background:var(--miere);color:#2a1a0e}
+.wa{background:#25D366;color:#fff}
+.b2{background:transparent;color:#f3ebe2;box-shadow:inset 0 0 0 2px #6e5440}
+.hero svg{width:100%;height:auto;display:block}
+.stats{display:flex;gap:32px;flex-wrap:wrap;margin-top:28px}
+.stats b{display:block;font-family:Archivo;font-size:30px;color:var(--miere)}
+.stats span{font-size:14px;color:#c9b39d}
+section{padding:64px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+h2{font-size:clamp(28px,4vw,40px)}
+.sub{color:var(--soft);margin:8px 0 0}
+.filt{display:flex;gap:8px;flex-wrap:wrap}
+.filt button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--nuc);color:#fff;border-color:var(--nuc)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;gap:16px;grid-auto-flow:dense}
+.card{position:relative;border-radius:20px;overflow:hidden;cursor:pointer;border:0;padding:0;text-align:left;color:#fff;font:inherit;background:#e9dccb;isolation:isolate;box-shadow:0 1px 2px #0001,0 8px 24px -12px #3b241680;animation:in .35s ease-out both}
+.card.big{grid-column:span 2;grid-row:span 2}.card.wide{grid-column:span 2}
+.card svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .4s ease-out}
+.card:hover svg{transform:scale(1.06)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 45%,#1d1209d9);z-index:1}
+.card .chip{position:absolute;top:14px;left:14px;z-index:2;background:#fffe;color:#3b2416;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px}
+.card .ov{position:absolute;left:0;right:0;bottom:0;padding:18px 20px;z-index:2;display:flex;justify-content:space-between;align-items:end;gap:12px}
+.card h3{font-size:20px;text-shadow:0 1px 8px #0006}.card.big h3{font-size:clamp(22px,2.6vw,30px)}
+.card .pr{flex:none;background:var(--miere);color:#2a1a0e;font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px}
+.card .more{display:block;font-size:13px;opacity:.85;margin-top:4px;transition:opacity .2s}
+.card:focus-visible{outline:3px solid var(--miere);outline-offset:3px}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:190px}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr);grid-auto-rows:240px}.card.big,.card.wide{grid-column:auto;grid-row:auto}.card.big{grid-row:span 1}}
+.steps{background:var(--card)}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.step b{font-family:Archivo;font-size:40px;color:var(--miere)}
+.step h3{font-size:20px;margin:6px 0}
+.step p{color:var(--soft);margin:0}
+.contact{background:var(--nuc);color:#f3ebe2}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.contact p{color:#d9c8b6}
+.list{display:grid;gap:12px;font-size:17px}
+.list div{background:#4a3020;border-radius:12px;padding:14px 18px}
+.list small{display:block;color:#c9b39d;font-size:13px}
+footer{text-align:center;font-size:13px;color:var(--soft);padding:24px}
+.bar{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px;background:var(--bg);border-top:1px solid var(--line);z-index:5}
+.bar .btn{justify-content:center}
+.bar .call{background:var(--nuc);color:#fff}
+dialog{border:0;padding:0;max-width:1100px;width:calc(100% - 32px);max-height:calc(100dvh - 32px);border-radius:24px;background:var(--bg);color:var(--ink);overflow:hidden}
+dialog[open]{animation:pop .3s ease-out}
+dialog::backdrop{background:#120b06cc;backdrop-filter:blur(4px)}
+@keyframes pop{from{opacity:0;transform:scale(.94) translateY(16px)}}
+.dl{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);max-height:calc(100dvh - 32px)}
+.gal{position:relative;background:#1d1209}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;height:100%}
+.slides::-webkit-scrollbar{display:none}
+.slides>div{flex:0 0 100%;scroll-snap-align:start;position:relative;aspect-ratio:4/3}
+.slides svg{width:100%;height:100%;display:block}
+.slides span{position:absolute;left:16px;bottom:16px;background:#000a;color:#fff;font-size:13px;padding:4px 10px;border-radius:999px}
+.arr{position:absolute;top:50%;translate:0 -50%;width:44px;height:44px;border-radius:50%;border:0;background:#fffe;color:#3b2416;font-size:22px;cursor:pointer;z-index:2;transition:opacity .2s}
+.arr[disabled]{opacity:0;pointer-events:none}
+.pv{left:12px}.nx{right:12px}
+.dots{position:absolute;bottom:16px;right:16px;display:flex;gap:6px}
+.dots button{width:12px;height:12px;padding:0;border-radius:50%;border:0;background:#fff7;cursor:pointer}
+.dots button[aria-current=true]{background:var(--miere);width:28px;border-radius:6px}
+.thumbs{display:flex;gap:8px;padding:10px;background:#1d1209}
+.thumbs button{flex:1;aspect-ratio:4/3;border:2px solid transparent;border-radius:10px;overflow:hidden;padding:0;cursor:pointer;background:#2a1a0e;opacity:.6}
+.thumbs button[aria-current=true]{border-color:var(--miere);opacity:1}
+.thumbs svg{width:100%;height:100%;display:block}
+.side{padding:28px;overflow-y:auto;display:flex;flex-direction:column;gap:14px}
+.side h3{font-size:clamp(24px,3vw,32px)}
+.side p{color:var(--soft);margin:0}
+.big-pr{font-family:Archivo,system-ui,sans-serif;font-size:30px;color:var(--miere);font-weight:800}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0}
+.specs div{background:var(--card);border-radius:12px;padding:10px 14px}
+.specs dt{font-size:13px;color:var(--soft)}.specs dd{margin:0;font-weight:600}
+.side .btn{justify-content:center}
+.nav2{display:flex;justify-content:space-between;gap:8px;margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+.nav2 button{min-height:44px;background:none;border:0;color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer;padding:0 4px}
+.nav2 button:hover{color:var(--miere)}
+.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#000a;color:#fff;font-size:24px;cursor:pointer;z-index:3}
+@media(max-width:800px){dialog{width:100%;max-width:none;max-height:94dvh;margin:auto 0 0;border-radius:24px 24px 0 0}dialog[open]{animation:up .3s ease-out}.dl{grid-template-columns:1fr;overflow-y:auto;max-height:94dvh}.side{overflow:visible}}
+@keyframes up{from{transform:translateY(60%);opacity:.4}}
+@media(min-width:900px){body{padding-bottom:0}.bar{display:none}}
+@media(max-width:800px){.hero .wrap,.contact .wrap{grid-template-columns:1fr}nav ul{display:none}.hero{padding-top:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="demo">Machetă demo: lucrările, prețurile și pozele sunt exemple. Pe site-ul final vor fi pozele tale reale.</div>
+<nav><div class="wrap"><a class="logo" href="#">Tâmplăria <span>Macovei</span></a>
+<ul><li><a href="#lucrari">Lucrări</a></li><li><a href="#cum">Cum lucrăm</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero"><div class="wrap">
+<div>
+<h1>Mobilier din lemn masiv, făcut pe măsura casei tale</h1>
+<p>Bucătării, dulapuri, mese și uși realizate la comandă, în atelierul nostru din Valea Jiului. Măsurăm, desenăm și montăm totul noi.</p>
+<div class="btns"><a class="btn b1" href="#lucrari">Vezi lucrările</a><a class="btn b2" href="#contact">Cere o ofertă</a></div>
+<div class="stats"><div><b>15+</b><span>ani de experiență</span></div><div><b>200+</b><span>lucrări montate</span></div><div><b>2 ani</b><span>garanție</span></div></div>
+</div>
+<svg viewBox="0 0 520 380" aria-label="Ilustrație: bucătărie din lemn">
+<rect x="0" y="0" width="520" height="380" rx="24" fill="#4a2f1d"/>
+<rect x="40" y="40" width="440" height="110" rx="8" fill="#a8703f"/>
+<g fill="#c28a52"><rect x="52" y="52" width="130" height="86" rx="4"/><rect x="195" y="52" width="130" height="86" rx="4"/><rect x="338" y="52" width="130" height="86" rx="4"/></g>
+<g fill="#e0a43a"><rect x="160" y="88" width="6" height="22" rx="3"/><rect x="210" y="88" width="6" height="22" rx="3"/><rect x="446" y="88" width="6" height="22" rx="3"/></g>
+<rect x="30" y="200" width="460" height="16" rx="4" fill="#e8d6bf"/>
+<rect x="40" y="216" width="440" height="130" rx="8" fill="#a8703f"/>
+<g fill="#c28a52"><rect x="52" y="228" width="130" height="106" rx="4"/><rect x="195" y="228" width="130" height="50" rx="4"/><rect x="195" y="284" width="130" height="50" rx="4"/><rect x="338" y="228" width="130" height="106" rx="4"/></g>
+<g fill="#e0a43a"><rect x="160" y="270" width="6" height="22" rx="3"/><rect x="240" y="250" width="40" height="6" rx="3"/><rect x="240" y="306" width="40" height="6" rx="3"/><rect x="346" y="270" width="6" height="22" rx="3"/></g>
+<rect x="225" y="168" width="70" height="32" rx="6" fill="#7a8a8f"/><rect x="255" y="150" width="10" height="20" fill="#7a8a8f"/>
+<circle cx="110" cy="186" r="14" fill="#6f9a5a"/><rect x="100" y="186" width="20" height="14" fill="#8b5a36"/>
+</svg>
+</div></header>
+
+<section id="lucrari"><div class="wrap">
+<div class="head"><div><h2>Lucrările noastre</h2><p class="sub">Apasă pe o lucrare ca să vezi detaliile și prețul.</p></div>
+<div class="filt" id="filt"></div></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section class="steps" id="cum"><div class="wrap">
+<h2 style="margin-bottom:28px">Cum lucrăm</h2>
+<div class="row">
+<div class="step"><b>1</b><h3>Ne suni sau ne scrii</h3><p>Ne spui ce îți dorești și ne trimiți câteva poze cu spațiul.</p></div>
+<div class="step"><b>2</b><h3>Venim la măsurat</h3><p>Luăm măsurile exacte și îți arătăm mostre de lemn și finisaje.</p></div>
+<div class="step"><b>3</b><h3>Primești oferta</h3><p>Desen și preț clar, fără costuri ascunse.</p></div>
+<div class="step"><b>4</b><h3>Execuție și montaj</h3><p>Lucrăm în atelier, apoi montăm totul la tine acasă.</p></div>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<div><h2>Hai să discutăm despre mobila ta</h2><p>Sună-ne sau scrie-ne pe WhatsApp. Răspundem de obicei în aceeași zi.</p>
+<div class="btns"><a class="btn b1" href="tel:+40700000000">Sună acum</a><a class="btn wa" href="https://wa.me/40700000000?text=Bun%C4%83%20ziua%2C%20a%C8%99%20dori%20o%20ofert%C4%83%20pentru%20mobilier.">WhatsApp</a></div></div>
+<div class="list">
+<div><small>Telefon</small>07xx xxx xxx</div>
+<div><small>Atelier</small>Valea Jiului, jud. Hunedoara</div>
+<div><small>Program</small>Luni – Vineri 8:00 – 17:00, Sâmbătă 9:00 – 13:00</div>
+</div></div></section>
+
+<footer><a href="https://falkyy.github.io/site-uri/">Site realizat de Andrei</a></footer>
+
+<div class="bar"><a class="btn call" href="tel:+40700000000">Sună</a><a class="btn wa" href="https://wa.me/40700000000">WhatsApp</a></div>
+
+<dialog id="dlg" aria-labelledby="dt"><button class="x" id="dx" aria-label="Închide">×</button><div class="dl">
+<div><div class="gal"><div class="slides" id="sl"></div><button class="arr pv" id="pv" aria-label="Poza anterioară">‹</button><button class="arr nx" id="nx" aria-label="Poza următoare">›</button><div class="dots" id="dots"></div></div><div class="thumbs" id="th"></div></div>
+<div class="side"><span class="tag" id="dcat"></span><h3 id="dt"></h3><div class="big-pr" id="dp"></div><p id="dd"></p><dl class="specs" id="dl"></dl>
+<a class="btn wa" id="dwa" href="#">Cere ofertă pe WhatsApp</a>
+<div class="nav2"><button id="lp">← Lucrarea anterioară</button><button id="ln">Următoarea →</button></div></div>
+</div></dialog>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="g1" x1="0" x2="1" y1="0" y2=".15"><stop offset="0" stop-color="#b07a45"/><stop offset=".3" stop-color="#a26c3a"/><stop offset=".55" stop-color="#b8834d"/><stop offset=".8" stop-color="#9c6635"/><stop offset="1" stop-color="#ad7642"/></linearGradient>
+<linearGradient id="g2" x1="0" x2="1" y1="0" y2=".2"><stop offset="0" stop-color="#cf9a60"/><stop offset=".4" stop-color="#c08a52"/><stop offset=".7" stop-color="#d4a46b"/><stop offset="1" stop-color="#bd8650"/></linearGradient>
+<linearGradient id="g3" x1="0" x2="1" y1="0" y2=".2"><stop offset="0" stop-color="#8b5a36"/><stop offset=".4" stop-color="#7a4d2c"/><stop offset=".7" stop-color="#94623c"/><stop offset="1" stop-color="#7d4f2e"/></linearGradient>
+<linearGradient id="g4" x1="0" x2="1"><stop offset="0" stop-color="#6e4226"/><stop offset=".5" stop-color="#83532f"/><stop offset="1" stop-color="#6a3f24"/></linearGradient>
+<linearGradient id="fl" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#c9a77f"/><stop offset="1" stop-color="#a9845c"/></linearGradient>
+<radialGradient id="lt" cx=".3" cy="0" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<pattern id="gr" width="40" height="8" patternUnits="userSpaceOnUse"><path d="M0 4 Q10 1 20 4 T40 4" fill="none" stroke="#3b2416" stroke-opacity=".08" stroke-width="1"/></pattern>
+</defs></svg>
+
+<script>
+{
+const F={
+buc:'<rect x="5" y="8" width="90" height="22" rx="2" fill="#a8703f"/><rect x="3" y="44" width="94" height="4" fill="#efe3d1"/><rect x="5" y="48" width="90" height="28" rx="2" fill="#a8703f"/><g fill="#c28a52"><rect x="8" y="11" width="26" height="16"/><rect x="37" y="11" width="26" height="16"/><rect x="66" y="11" width="26" height="16"/><rect x="8" y="51" width="26" height="22"/><rect x="37" y="51" width="26" height="22"/><rect x="66" y="51" width="26" height="22"/></g><g fill="#e0a43a"><rect x="30" y="16" width="1.5" height="6"/><rect x="40" y="16" width="1.5" height="6"/><rect x="88" y="16" width="1.5" height="6"/><rect x="18" y="53" width="8" height="1.5"/><rect x="46" y="53" width="8" height="1.5"/><rect x="75" y="53" width="8" height="1.5"/></g><rect x="40" y="38" width="16" height="6" rx="1" fill="#8d9a9e"/><circle cx="20" cy="40" r="4" fill="#6f9a5a"/>',
+dul:'<rect x="22" y="2" width="56" height="76" rx="2" fill="#8b5a36"/><g fill="#b98049"><rect x="25" y="5" width="16" height="70"/><rect x="42" y="5" width="16" height="70"/><rect x="59" y="5" width="16" height="70"/></g><g fill="#e0a43a"><rect x="38" y="36" width="1.5" height="8"/><rect x="44" y="36" width="1.5" height="8"/><rect x="72" y="36" width="1.5" height="8"/></g>',
+masa:'<rect x="8" y="28" width="84" height="7" rx="2" fill="#8b5a36"/><g fill="#a8703f"><rect x="14" y="35" width="6" height="40"/><rect x="80" y="35" width="6" height="40"/></g><g fill="#c28a52"><rect x="0" y="22" width="3" height="53"/><rect x="0" y="45" width="12" height="3"/><rect x="9" y="45" width="3" height="30"/><rect x="97" y="22" width="3" height="53"/><rect x="88" y="45" width="12" height="3"/><rect x="88" y="45" width="3" height="30"/></g><ellipse cx="50" cy="26" rx="8" ry="2.5" fill="#efe3d1"/><rect x="48" y="17" width="4" height="9" rx="1" fill="#6f9a5a"/>',
+usa:'<rect x="27" y="0" width="46" height="78" fill="#efe3d1"/><rect x="30" y="2" width="40" height="76" rx="1" fill="#7a4a2a"/><g fill="#a8703f"><rect x="35" y="8" width="30" height="28" rx="2"/><rect x="35" y="42" width="30" height="30" rx="2"/></g><circle cx="64" cy="40" r="2" fill="#e0a43a"/><rect x="61" y="39" width="6" height="2" rx="1" fill="#e0a43a"/>',
+pat:'<rect x="6" y="18" width="14" height="56" rx="2" fill="#8b5a36"/><rect x="18" y="46" width="78" height="14" rx="2" fill="#a8703f"/><rect x="18" y="36" width="76" height="11" rx="3" fill="#f4ece2"/><rect x="18" y="40" width="50" height="8" rx="3" fill="#7d9bb0"/><rect x="21" y="29" width="18" height="9" rx="3" fill="#fff"/><g fill="#8b5a36"><rect x="20" y="60" width="5" height="14"/><rect x="88" y="60" width="5" height="14"/></g>',
+bib:'<rect x="24" y="2" width="52" height="76" fill="#8b5a36"/><g fill="#c28a52"><rect x="28" y="6" width="44" height="16"/><rect x="28" y="26" width="44" height="16"/><rect x="28" y="50" width="21" height="24"/><rect x="51" y="50" width="21" height="24"/></g><g fill="#6f9a5a"><rect x="31" y="10" width="4" height="12"/><rect x="36" y="12" width="4" height="10"/></g><g fill="#3b5f7a"><rect x="52" y="29" width="4" height="13"/><rect x="57" y="30" width="4" height="12"/></g><rect x="62" y="28" width="4" height="14" fill="#c1121f" opacity=".7"/><circle cx="62" cy="17" r="4" fill="#e0a43a"/><g fill="#e0a43a"><rect x="46" y="60" width="1.5" height="6"/><rect x="53" y="60" width="1.5" height="6"/></g>'
+};
+const wood=s=>s.replaceAll('#a8703f','url(#g1)').replaceAll('#c28a52','url(#g2)').replaceAll('#b98049','url(#g2)').replaceAll('#8b5a36','url(#g3)').replaceAll('#7a4a2a','url(#g4)');
+const scene=(x,vb)=>`<svg viewBox="${vb||'0 0 400 300'}" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="${x.w}"/><rect width="400" height="300" fill="url(#lt)"/><rect y="240" width="400" height="60" fill="url(#fl)"/><rect y="240" width="400" height="60" fill="url(#gr)"/><rect y="236" width="400" height="5" fill="#fff" opacity=".6"/><ellipse cx="200" cy="242" rx="130" ry="8" fill="#000" opacity=".15"/><g transform="translate(80 48) scale(2.4)">${wood(F[x.s])}</g></svg>`;
+const swatch=x=>`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="url(#${x.g})"/><rect width="400" height="300" fill="url(#gr)"/><rect width="400" height="300" fill="url(#lt)"/><rect x="24" y="226" width="220" height="50" rx="12" fill="#000" opacity=".45"/><text x="40" y="258" fill="#fff" font-family="Inter,sans-serif" font-size="18" font-weight="600">${x.l} · ${x.f}</text></svg>`;
+const L=[
+{t:'Bucătărie din stejar masiv',c:'Bucătării',s:'buc',w:'#dfe6e2',g:'g1',p:'de la 9.500 lei',d:'Bucătărie completă pe colț, uși din stejar masiv, blat din lemn uleiat. Sertare cu închidere lentă și balamale reglabile.',m:'3,2 m + 1,8 m',l:'Stejar masiv',f:'Ulei natural',z:'4–5 săptămâni',k:'big'},
+{t:'Dulap dormitor 3 uși',c:'Dulapuri',s:'dul',w:'#e8e0d6',g:'g2',p:'de la 3.800 lei',d:'Dulap cu bară de haine și rafturi reglabile, făcut exact pe măsura nișei.',m:'180 × 240 × 60 cm',l:'Brad încleiat',f:'Lac mat',z:'2–3 săptămâni'},
+{t:'Masă extensibilă 8 persoane',c:'Mese',s:'masa',w:'#e6dccf',g:'g3',p:'de la 2.400 lei',d:'Masă de sufragerie cu extensie, picioare masive și colțuri rotunjite. Vine cu scaune asortate la cerere.',m:'160–220 × 90 cm',l:'Fag',f:'Baiț nuc + lac',z:'2 săptămâni',k:'wide'},
+{t:'Ușă de interior cu tăblii',c:'Uși',s:'usa',w:'#d9e1e6',g:'g4',p:'de la 1.300 lei',d:'Ușă clasică cu două tăblii, livrată cu toc, pervaz și feronerie.',m:'80 × 203 cm',l:'Molid',f:'Vopsit sau lăcuit',z:'10 zile'},
+{t:'Pat matrimonial cu tăblie',c:'Dormitor',s:'pat',w:'#e4dde6',g:'g1',p:'de la 2.900 lei',d:'Pat solid cu somieră din lemn și tăblie înaltă. Îmbinări fără scârțâit.',m:'160 × 200 cm',l:'Stejar',f:'Ulei natural',z:'2–3 săptămâni',k:'wide'},
+{t:'Bibliotecă pe perete',c:'Dulapuri',s:'bib',w:'#e2e6dc',g:'g2',p:'de la 2.100 lei',d:'Bibliotecă cu rafturi deschise sus și uși jos, prinsă sigur în perete.',m:'100 × 220 × 35 cm',l:'Brad',f:'Lac incolor',z:'2 săptămâni',k:'wide'}
+];
+const views=x=>[[scene(x),'Ansamblu'],[scene(x,'110 60 180 135'),'Detaliu'],[swatch(x),'Lemn și finisaj']];
+const $=id=>document.getElementById(id);
+const cats=['Toate',...new Set(L.map(x=>x.c))];
+let cur='Toate',open=-1;
+const filt=$('filt'),grid=$('grid');
+const vis=()=>L.map((x,i)=>i).filter(i=>cur==='Toate'||L[i].c===cur);
+function draw(){
+filt.innerHTML=cats.map(c=>`<button aria-pressed="${c===cur}" data-c="${c}">${c}</button>`).join('');
+grid.innerHTML=vis().map((i,n)=>{const x=L[i];return `<button class="card ${cur==='Toate'?x.k||'':''}" data-i="${i}" style="animation-delay:${n*50}ms" aria-label="${x.t}, ${x.p}. Deschide detaliile">${scene(x)}<span class="chip">${x.c}</span><div class="ov"><div><h3>${x.t}</h3><span class="more">Vezi detalii și poze →</span></div><span class="pr">${x.p.replace('de la ','')}</span></div></button>`}).join('');
+}
+draw();
+filt.onclick=e=>{const b=e.target.closest('button');if(b){cur=b.dataset.c;draw()}};
+const sl=$('sl'),dots=$('dots'),th=$('th'),dlg=$('dlg');
+function fill(i){open=i;const x=L[i],v=views(x);
+sl.innerHTML=v.map(([s,l])=>`<div>${s}<span>${l}</span></div>`).join('');
+dots.innerHTML=v.map((_,k)=>`<button aria-label="Poza ${k+1}" data-k="${k}"></button>`).join('');
+th.innerHTML=v.map(([s,l],k)=>`<button aria-label="${l}" data-k="${k}">${s}</button>`).join('');
+$('dcat').textContent=x.c;$('dt').textContent=x.t;$('dp').textContent=x.p;$('dd').textContent=x.d;
+$('dl').innerHTML=[['Dimensiuni',x.m],['Lemn',x.l],['Finisaj',x.f],['Termen',x.z]].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+$('dwa').href='https://wa.me/40700000000?text='+encodeURIComponent('Bună ziua, aș dori o ofertă pentru: '+x.t);
+sl.scrollLeft=0;sync();}
+const idx=()=>Math.round(sl.scrollLeft/(sl.clientWidth||1));
+function sync(){const k=idx(),n=sl.children.length;
+for(const b of dots.children)b.setAttribute('aria-current',b.dataset.k==k);
+for(const b of th.children)b.setAttribute('aria-current',b.dataset.k==k);
+$('pv').disabled=k<=0;$('nx').disabled=k>=n-1;}
+const go=k=>sl.children[k]&&sl.scrollTo({left:k*sl.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+sl.addEventListener('scroll',()=>requestAnimationFrame(sync));
+$('pv').onclick=()=>go(idx()-1);$('nx').onclick=()=>go(idx()+1);
+dots.onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.k)};
+th.onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.k)};
+const step=d=>{const v=vis(),p=v.indexOf(open);fill(v[(p+d+v.length)%v.length])};
+$('lp').onclick=()=>step(-1);$('ln').onclick=()=>step(1);
+grid.onclick=e=>{const b=e.target.closest('.card');if(!b)return;fill(+b.dataset.i);dlg.showModal();sync()};
+$('dx').onclick=()=>dlg.close();
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(idx()+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(idx()-1)}});
+}
+</script>
+</body>
+</html>

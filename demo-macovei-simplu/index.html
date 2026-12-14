@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tâmplăria Macovei — Machetă site simplu</title>
+<meta name="theme-color" content="#3b2416">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tâmplăria Macovei – Varianta simplă">
+<meta property="og:description" content="O pagină de prezentare cu câteva lucrări și contact. Machetă de site realizată de Andrei.">
+<meta property="og:url" content="https://falkyy.github.io/demo-macovei-simplu/">
+<meta property="og:image" content="https://falkyy.github.io/demo-macovei-simplu/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16100b);--ink:light-dark(#22170f,#f3ebe2);--soft:light-dark(#6b5a4c,#c9b9aa);--nuc:#3b2416;--miere:#e0a43a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+.demo{background:var(--miere);color:#2a1a0e;font-size:13px;text-align:center;padding:6px 12px}
+header{background:var(--nuc);color:#f3ebe2;text-align:center;padding:48px 20px}
+h1{font:800 clamp(32px,5vw,46px)/1.05 Archivo,system-ui,sans-serif;margin:0}
+h1 span{color:var(--miere)}
+header p{color:#d9c8b6;max-width:52ch;margin:14px auto 0;font-size:17px}
+main{max-width:1000px;margin:0 auto;padding:40px 20px}
+h2{font:800 26px/1.1 Archivo,system-ui,sans-serif;margin:0 0 18px}
+.pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pics svg{width:100%;height:auto;display:block;border-radius:14px}
+.contact{margin-top:40px;background:light-dark(#f6f1ec,#221911);border-radius:16px;padding:24px;text-align:center}
+.contact b{display:block;font-size:22px;margin:6px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:12px;font-weight:600;text-decoration:none;background:var(--nuc);color:#fff;margin-top:8px}
+.btn:focus-visible{outline:2px solid var(--miere);outline-offset:3px}
+footer{text-align:center;font-size:13px;color:var(--soft);padding:24px}footer a{color:inherit}
+@media(max-width:640px){.pics{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo">Machetă demo, varianta simplă (150 lei). Textul și pozele sunt exemple.</div>
+<header>
+<h1>Tâmplăria <span>Macovei</span></h1>
+<p>Mobilier din lemn masiv la comandă: bucătării, dulapuri, mese și uși. Valea Jiului.</p>
+</header>
+<main>
+<h2>Câteva lucrări</h2>
+<div class="pics">
+<svg viewBox="0 0 400 300" role="img" aria-label="Bucătărie din lemn"><rect width="400" height="300" fill="#dfe6e2"/><rect y="240" width="400" height="60" fill="#bf9a70"/><g transform="translate(80 48) scale(2.4)"><rect x="5" y="8" width="90" height="22" rx="2" fill="#a8703f"/><rect x="3" y="44" width="94" height="4" fill="#efe3d1"/><rect x="5" y="48" width="90" height="28" rx="2" fill="#a8703f"/><g fill="#c28a52"><rect x="8" y="11" width="26" height="16"/><rect x="37" y="11" width="26" height="16"/><rect x="66" y="11" width="26" height="16"/><rect x="8" y="51" width="26" height="22"/><rect x="37" y="51" width="26" height="22"/><rect x="66" y="51" width="26" height="22"/></g></g></svg>
+<svg viewBox="0 0 400 300" role="img" aria-label="Dulap din lemn"><rect width="400" height="300" fill="#e8e0d6"/><rect y="240" width="400" height="60" fill="#bf9a70"/><g transform="translate(80 48) scale(2.4)"><rect x="22" y="2" width="56" height="76" rx="2" fill="#8b5a36"/><g fill="#b98049"><rect x="25" y="5" width="16" height="70"/><rect x="42" y="5" width="16" height="70"/><rect x="59" y="5" width="16" height="70"/></g><g fill="#e0a43a"><rect x="38" y="36" width="1.5" height="8"/><rect x="44" y="36" width="1.5" height="8"/></g></g></svg>
+<svg viewBox="0 0 400 300" role="img" aria-label="Masă din lemn"><rect width="400" height="300" fill="#e6dccf"/><rect y="240" width="400" height="60" fill="#bf9a70"/><g transform="translate(80 48) scale(2.4)"><rect x="8" y="28" width="84" height="7" rx="2" fill="#8b5a36"/><g fill="#a8703f"><rect x="14" y="35" width="6" height="40"/><rect x="80" y="35" width="6" height="40"/></g></g></svg>
+</div>
+<div class="contact">Pentru comenzi și oferte sunați la<b>07xx xxx xxx</b><a class="btn" href="tel:+40700000000">Sună acum</a></div>
+</main>
+<footer><a href="https://falkyy.github.io/site-uri/">Site realizat de Andrei</a></footer>
+</body>
+</html>
